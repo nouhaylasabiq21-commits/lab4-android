@@ -24,24 +24,6 @@ L’utilisateur peut basculer entre deux fragments via des boutons, avec gestion
 https://github.com/user-attachments/assets/58ca8771-f134-4f65-aa21-d9e5213dba17
 
 
-
-## 🏗️ Structure du projet
-
-
-com.example.lab4
-│
-├── MainActivity.java
-├── FragmentOne.java
-├── FragmentTwo.java
-│
-res/layout/
-├── activity_main.xml
-├── fragment_one.xml
-└── fragment_two.xml
-
-
----
-
 ## ⚙️ Fonctionnement
 
 L’activité contient un `FrameLayout` vide utilisé comme conteneur.
